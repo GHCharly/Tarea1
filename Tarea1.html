@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+    <title>TAREA 1</title>
+    <base href="https://www.google.com/" target="_blank">
+    <link rel="icon" type="image/x-icon" href="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\favicon.jpg">  
+    <meta charset="UTF-8">
+    <meta name="Carlos Ledezma Arce" content="width=device-width, initial-scale=1.0">
+    <style>
+    .myDiv {
+        border: 6px outset black;
+        background-color: lightgreen;    
+        text-align: center;
+    }
+    </style>
+</head>
+<body>
+    <h1>Etiquetas en HTML5</h1>
+    <hgroup>
+        <h2>Etiquetas de estructura de sección</h2>
+        <p><b>Estudiante:</b> Carlos José Ledezma Arce</p>
+        <address>
+            Etiqueta de dirección:<br>
+            Escrito por <a href="mailto:caledezmaar@est.utn.ac.cr">Carlos Ledezma Arce</a>.<br> 
+            Calle Loria, San Isidro.<br>
+            Alajuela, CR.
+        </address>
+        <div class="myDiv">
+            <p>Esto es texto dentro de una etiqueta div</p>
+        </div>
+        <h3>La etiqueta iframe:</h3>
+        <iframe src="https://www.google.com" title="Google"></iframe>
+    </hgroup>
+    
+    <h2>Etiquetas de estructura de grupo</h2>
+        <h3>Etiqueta ul para listas desordenadas</h3>
+            <ul>
+                <li>Saprissa</li>
+                <li>LDA</li>
+                <li>CSH</li>
+                <li>Se usa la etiqueta li implicitamente</li>
+            </ul>
+        <h3>Etiqueta ol para listas ordenadas</h3>
+            <ol>
+                <li>Juan</li>
+                <li>Marcos</li>
+                <li>Lucas</li>
+                <li>Mateo</li>
+                <li>Se usa la etiqueta li implicitamente</li>
+            </ol>
+        <h3>Etiquetas dl, dd y dt</h3>
+            <p>Se usan para una lista de descripción:</p>
+            <dl>
+                <dt>Saprissa</dt>
+                <dd>El mejor de Costa Rica</dd>
+                <dt>LDA</dt>
+                <dd>El segundo mejor de Costa Rica</dd>
+            </dl>
+        <h3>Las etiquetas figure y figcaption</h3>
+        <figure>
+            <img src="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\Saprissa.png" alt="Escudo del Saprissa" style="width:20%">
+            <figcaption>Fig.1 - Escudo del Deportivo Saprissa de CR.</figcaption>
+        </figure>
+        <h3>Etiquetas details y summary</h3>
+        <details>
+            <summary>UTN</summary>
+            <p>La UTN significa Universidad Tecnica Nacional por sus siglas en español y es una universidad pública de CR.</p>
+        </details>
+        <dialog open>Esto es una ventana abierta de dialog</dialog>
+    <h2>Etiquetas de texto</h2>
+    <h3>Etiquetas p y br</h3>
+    <p>Esto es un texto.<br>Y este es su respectivo salto de linea</p>
+    <h3>Etiqueta pre</h3>
+    <pre>
+        Este texto      está contenido
+        en una etiqueta
+        pre.
+    </pre>
+    <h3>Etiqueta blockquote</h3>
+    <p>Cita del sitio web de National Geographic:</p>
+    <blockquote cite="https://www.nationalgeographic.com/history/article/jacque-cousteau-ancient-pottery-shipwreck">
+        The cargo went down in the western Mediterranean around 200 B.C., only to rise again a couple of millennia later thanks to Jacques-Yves Cousteau, famed oceanographer, scuba-gear pioneer, and National Geographic Explorer. In 1952, off a French islet near Marseille, his divers launched one of the world’s first underwater excavations, and the breadth of the haul was extraordinary. Alongside more than 7,000 ceramic pieces were some 2,000 clay jugs, called amphorae, once full of wine.
+    </blockquote>
+    <h3>Etiqueta q</h3>
+    <p>Cousteau escribió: 
+        <q>I tasted all the mustiness and age there is in this world.</q>
+        Refiriéndose al descubrimiento de un antiguo vino que probó.</p>
+    <h3>Etiqueta cite</h3>
+    <p><cite>Jesús Cristo</cite> por Roberto Carlos. Escrita en 1970.</p>
+    <h3>Etiqueta abbr</h3>
+    <p><abbr title="HyperText Markup Language">HTML</abbr> es el lenguaje estándar para estructurar y organizar el contenido de páginas web.</p>
+    <h3>Etiqueta dfn</h3>
+    <p><dfn>CSS</dfn> es el lenguaje de diseño utilizado para estilizar y estructurar la presentación de documentos HTML.</p>
+    <h3>Etiqueta code</h3>
+    <p>La palabara clave reservada <code>true</code> en C# es un literal booleano en minúsculas utilizado para representar un estado verdadero en expresiones lógicas.</p>
+    <h3>Etiqueta kbd</h3>
+    <p>Presione <kbd>Alt</kbd> + <kbd>164</kbd> para digitar una ñ (Windows).</p>
+    <h3>Etiqueta b</h3>
+    <p>Usada para resaltar el texto en <b>negrita</b>.</p>
+    <h3>Etiqueta strong</h3>
+    <p>El domingo 1ero de febrero.</p>
+    <p><strong>¡Salga a votar!</strong></p>
+    <h3>Etiqueta i</h3>
+    <p>Los invito a desafiar el <i>status quo</i>.</p>
+    <h3>Etiqueta em</h3>
+    <p>¡Es hora de <em>conectar</em> con Dios!</p>
+    <h3>Etiqueta mark</h3>
+    <p>No se olvide de leer <mark>la Biblia</mark> hoy.</p>
+    <h3>Etiqueta small</h3>
+    <p>Hace que el tamaño de letra en <small>el texto sea más pequeña.</small></p>
+    <h3>Etiquetas del e ins</h3>
+    <p>Mi lenguaje de programación favorito es <del>Java</del> <ins>C#</ins>.</p>
+    <h3>Etiquetas sub y sup</h3>
+    <p>La nomenclatura química del dióxido de carbono es CO<sub>2</sub>.</p>
+    <p>En matemáticas 2<sup>4</sup> = 16.</p>
+    <h3>Etiqueta time</h3>
+    <p>El partido de futbol es de las <time>16:00</time> a las <time>18:00</time> los Domingos.</p>
+    <h3>Etiqueta data</h3>
+    <p>A continuación se le da una lista de colores pero además cada color está asociado a un número:</p>
+    <ul>
+        <li><data value="4">Verde</data></li>
+        <li><data value="5">Amarillo</data></li>
+        <li><data value="6">Rojo</data></li>
+    </ul>
+    <h3>Etiqueta span</h3>
+    <p>La sangre que pasa por mis venas es <span style="color:red;font-weight:bold">roja</span>
+        pero mi corazón es <span style="color:purple;font-weight:bold">
+            morado</span> hasta la muerte. El primero de febrero mi voto es 
+            <span style="color: turquoise;font-weight: bold;">turquesa</span> y mi estandarte es 
+            <span style="color: white;font-weight: bold;background-color: black;">blanco, </span>
+            <span style="color: blue;font-weight: bold;">azul, </span>
+            <span style="color: red;font-weight: bold;">rojo</span>.</p>
+    <h2>Etiquetas de enlace</h2>
+    <h3>Etiqueta a</h3>
+    <a href="https://github.com/">Visite Github.com</a>
+    <h3>Etiquetas map y area</h3>
+    <p>Haga click en los paises:</p>
+    <img src="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\CRPanama.jpeg" alt="Países Vecinos" usemap="#países" width="250" height="229">
+    <map name="países">
+        <area shape="rect" coords="52,42,120,99" alt="Costa Rica" href="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\CR.jpeg">
+        <area shape="rect" coords="113,74,240,122" alt="Panamá" href="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\panama.png">
+    </map>
+    <h2>Etiquetas de imagen</h2>
+    <h3>Etiqueta img (Carlos Ledezma Arce)</h3>
+    <img src="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\Crestones.jpg" alt="Carlos Ledezma Arce" width="500" height="500">
+    <h3>Etiqueta picture</h3>
+    <p>Minimize o maximize el buscador para ver las diferentes imágenes.</p>
+    <picture>
+        <source media="(min-width:650px)" srcset="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\deportesGrande.jpeg">
+        <source media="(min-width:465px)" srcset="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\deportesPeque.jpeg">
+        <img src="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\images\deportes.jpeg" alt="Deportes" style="width:auto;">
+    </picture>
+    <h3>Etiqueta HTML5 Canvas</h3>
+    <canvas id="Canvas" width="400" height="100" style="border:3px solid green"></canvas>
+    <h3>Etiqueta svg</h3>
+    <svg width="150" height="150">
+        <circle cx="60" cy="60" r="50" stroke="red" stroke-width="5" fill="blue" />
+    </svg>
+    <h2>Etiquetas de multimedia</h2>
+    <h3>Etiquetas audio y source</h3>
+    <p>Dele play para escuchar el sonido:</p>
+    <audio controls>
+        <source src="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\multimedia\efectoMP3.mp3" type="audio/mpeg">
+        <source src="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\multimedia\efectoWAV.wav" type="audio/wav">
+    </audio>
+    <h3>Etiquetas video y source</h3>
+    <video width="380" height="260" controls>
+        <source src="C:\Users\user\OneDrive - Universidad Técnica Nacional\Documentos\2026\DisenhoAplicacionesWeb\Semana1\Tarea1\multimedia\Tigre.mp4" type="video/mp4">
+    </video>
+    <h3>Etiqueta iframe</h3>
+    <iframe src="https://www.youtube.com/watch?v=UZoQYiftlo0" title="Templo de Salomón IA"></iframe>
+</body>
+</html>
